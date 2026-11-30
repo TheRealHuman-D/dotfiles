@@ -1,0 +1,58 @@
+# Language config
+language = en 
+
+# Font config
+font-family = JetBrainsMono Nerd Font 
+font-size = 10.5
+font-feature = -liga, -calt, -dlig
+
+# Cursor config
+cursor-style = block
+cursor-style-blink = true
+cursor-color = cell-foreground
+cursor-text = cell-background
+
+# Theme config
+theme = Monokai Classic 
+
+# Background config
+# background-image = "/home/TheContributorVN/Personal/dotfiles/images/mountain_night.png"
+# background-image-opacity = 0.2
+background-opacity = 0.9
+#background-blur = 20 
+# background-blur-radius = 20
+# background-image-position = center
+# background-image-fit = cover
+
+# Window Config
+confirm-close-surface = false
+window-save-state = always
+mouse-hide-while-typing = true
+window-decoration = server 
+window-padding-x = 2
+window-padding-y = 0
+window-padding-balance = true
+window-height = 38
+window-width = 144
+#fullscreen = true
+
+# Update Ghostty Config
+auto-update = download
+auto-update-channel = stable
+
+# Extras 
+shell-integration =  
+shell-integration-features = no-cursor,ssh-terminfo,ssh-env
+
+# Clipboard
+clipboard-read = allow
+
+# Notifications
+app-notifications = no-clipboard-copy
+
+# Shaders
+# custom-shader = shaders/bettercrt.glsl
+# custom-shader = shaders/retro-terminal.glsl
+
+# Key Binddings
+keybind = ctrl+enter=unbind

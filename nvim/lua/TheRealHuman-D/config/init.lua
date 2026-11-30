@@ -1,0 +1,5 @@
+require("TheRealHuman-D.config.option")
+require("TheRealHuman-D.config.keymap")
+require("TheRealHuman-D.config.helper")
+require("TheRealHuman-D.config.command")
+require("TheRealHuman-D.config.file-extendsion")
